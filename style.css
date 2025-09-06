@@ -1,0 +1,60 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+
+    height: 100%;
+    width: 100%;
+    /* display: flex;
+    align-items: center;
+    justify-content: center; */
+    
+}
+.cards{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    height: 300px;
+    width: 230px;
+    border: 2px solid rgb(190, 196, 180);
+    border-radius: 20px;
+    overflow: hidden; /* he picture la perfect basvato shape madye ani border chya baher jau det nahi */ 
+}
+#card1{
+    z-index: 4;
+}
+
+#card2{
+    z-index: 3;
+    rotate: -7deg;
+
+}
+#card3{
+    z-index: 2;
+    rotate: -14deg;
+}
+#card4{
+    z-index: 1;
+    rotate: -21deg;
+}
+
+img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+#card2:hover{
+    z-index: 10;
+}
+#card3:hover{
+    z-index: 10;
+}
+#card4:hover{
+    z-index: 10;
+}
